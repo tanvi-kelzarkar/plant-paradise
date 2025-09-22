@@ -1,0 +1,48 @@
+.main-header {
+  background-color: #f1f1f1;
+  padding: 10px 20px;
+  border-bottom: 1px solid #ddd;
+}
+
+.main-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.site-title {
+  font-size: 1.5rem;
+  font-weight: bold;
+  text-decoration: none;
+  color: #333;
+}
+
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-links a {
+  text-decoration: none;
+  color: #555;
+  font-size: 1.1rem;
+  transition: color 0.3s;
+}
+
+.nav-links a:hover {
+  color: #4CAF50;
+}
+
+.cart-icon {
+  font-size: 1.5rem;
+  color: #4CAF50;
+}
+
+.cart-count {
+  font-size: 1rem;
+  font-weight: bold;
+  margin-left: -5px; /* Adjust to sit on the icon */
+}
